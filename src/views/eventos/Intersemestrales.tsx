@@ -7,7 +7,7 @@ export default function Intersemestrales() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   //enlace de Google Forms
-  const googleFormUrl = "https://forms.gle/HjmUpFymSyKxD8V8A";
+  const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSd2sofL65Ev8D4LkIouTz7YU-QK6kJFlBxoEcCkwJDOFUiAqw/viewform";
 
   return (
     <div className="bg-white py-12 sm:py-16">
