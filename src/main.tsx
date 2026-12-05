@@ -9,6 +9,7 @@ import HeaderAndFooter from './layouts/HeaderAndFooter';     // Layout estándar
 
 // --- COMPONENTES DE UTILIDAD ---
 import ScrollToTop from './components/ScrollToTop'; // <--- 1. IMPORTANTE: Importamos el componente de scroll
+import VisitTracker from './components/VisitTracker'; // Contador de visitas (hits)
 
 // --- VISTAS (PÁGINAS) ---
 import App from './views/Inicio'; // Página de Inicio
@@ -38,6 +39,7 @@ createRoot(document.getElementById('root')!).render(
       {/* 2. IMPORTANTE: Colocamos ScrollToTop aquí, antes de las rutas */}
       {/* Esto asegura que cada vez que cambies de página, la vista empiece desde arriba */}
       <ScrollToTop />
+      <VisitTracker />
 
       <Routes>
         
